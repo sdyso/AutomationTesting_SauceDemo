@@ -1,0 +1,21 @@
+# Folder cache Python
+__pycache__/
+*.pyc
+
+# Folder laporan yang digenerasi
+reports/
+*.html
+
+# Virtual Environment (jika Anda pakai)
+venv/
+.venv/
+env/
+*.env
+
+# File log
+*.log
+
+# Folder spesifik OS/Editor
+.vscode/
+.idea/
+.DS_Store
